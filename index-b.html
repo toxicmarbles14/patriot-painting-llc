@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Patriot Painting LLC offers a fictional showcase of painting and drywall services in Chicago, including interior painting, drywall installation, and repairs.">
+<title>Patriot Painting LLC | Chicago Painting & Drywall</title>
+<style>
+:root {
+  --navy:#102b4e;
+  --blue:#214d7b;
+  --red:#b52332;
+  --white:#ffffff;
+  --cream:#f6f7f9;
+  --ink:#263345;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.7;background:var(--white)}
+a{color:var(--blue)}
+.notice{background:#fff2d6;color:#493918;text-align:center;padding:12px 18px;font-size:13px;font-weight:bold}
+.topbar{background:var(--navy);color:white;padding:9px 6%;font-size:13px;text-align:right}
+.site-header{background:white;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 6%;border-bottom:4px solid var(--red)}
+.logo{text-decoration:none;color:var(--navy);font-weight:900;font-size:25px;line-height:1.1;letter-spacing:1px}
+.logo span{color:var(--red)}
+.logo small{display:block;font-size:11px;letter-spacing:3px;margin-top:7px;color:var(--blue)}
+nav{display:flex;flex-wrap:wrap;gap:7px}
+nav a{color:var(--navy);text-decoration:none;font-size:13px;font-weight:bold;padding:10px;border-radius:3px}
+nav a:hover,nav a.active{background:var(--red);color:white}
+.hero{position:relative;overflow:hidden;min-height:560px;display:flex;align-items:center;justify-content:center;text-align:center;background:#17375e;color:white;padding:75px 20px}
+.flag{position:absolute;inset:-12%;transform:rotate(-5deg) skewY(-3deg);animation:wave 6s ease-in-out infinite alternate;background:repeating-linear-gradient(to bottom,#b31942 0%,#b31942 7.6923%,#fff 7.6923%,#fff 15.3846%);opacity:.7}
+.flag-stars{position:absolute;left:0;top:0;width:43%;height:54%;background:#0a3161;color:white;display:flex;align-items:center;justify-content:center;font-size:24px;letter-spacing:8px;line-height:1.7;overflow:hidden;padding:20px}
+@keyframes wave{from{transform:rotate(-5deg) skewY(-3deg) scale(1.06)}to{transform:rotate(-2deg) skewY(3deg) scale(1.13)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,24,46,.91),rgba(7,24,46,.55))}
+.hero-content{position:relative;z-index:1;max-width:830px}
+.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:bold;color:#ffd5a0}
+.hero h1{font-size:clamp(36px,6vw,68px);line-height:1.1;margin:18px 0}
+.hero p{font-size:19px;max-width:660px;margin:0 auto 28px}
+.btn{display:inline-block;background:var(--red);color:white;text-decoration:none;font-weight:bold;padding:14px 26px;border-radius:3px;margin:5px}
+.btn:hover{background:#8e1726}
+.btn-outline{background:transparent;border:2px solid white}
+.btn-outline:hover{background:white;color:var(--navy)}
+.container{max-width:1150px;margin:auto;padding:75px 24px}
+.section-label{color:var(--red);font-size:13px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(28px,4vw,40px);color:var(--navy);line-height:1.2;margin:12px 0 22px}
+h3{color:var(--navy)}
+.lead{font-size:18px;max-width:850px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:white;border:1px solid #e0e5ed;border-bottom:4px solid var(--red);padding:30px;box-shadow:0 8px 25px rgba(0,0,0,.06)}
+.card h3{font-size:22px;margin:0 0 12px}
+.card a{font-weight:bold}
+.soft{background:var(--cream)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.feature{background:var(--navy);color:white;padding:40px;border-left:7px solid var(--red)}
+.feature h3{color:white;font-size:28px}
+.feature strong{color:#ffcf9d}
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.step{padding:20px 0;border-top:4px solid var(--red)}
+.step:before{counter-increment:step;content:"0" counter(step);display:block;color:var(--red);font-size:32px;font-weight:bold}
+.cta{background:var(--blue);text-align:center;color:white;padding:60px 24px}
+.cta h2{color:white}
+footer{background:var(--navy);color:white;text-align:center;padding:40px 20px 0}
+footer a{color:white;margin:0 8px}
+footer .notice{margin-top:35px}
+@media(max-width:800px){
+ .site-header{flex-direction:column;text-align:center}
+ nav{justify-content:center}
+ .grid,.steps,.split{grid-template-columns:1fr}
+ .container{padding:50px 20px}
+ .hero{min-height:500px}
+ .flag-stars{font-size:15px;letter-spacing:3px}
+ .topbar{text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+ .flag{animation:none}
+ html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="notice">This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.</div>
+
+<div class="topbar">Proudly Inspired by Chicago & Its Surrounding Communities</div>
+
+<header class="site-header">
+<a class="logo" href="index.html">PATRIOT <span>PAINTING</span><small>LLC | PAINTING & DRYWALL</small></a>
+<nav aria-label="Main navigation">
+<a class="active" aria-current="page" href="index.html">Home</a>
+<a href="painting-drywall-services-chicago.html">Our Services</a>
+<a href="chicago-painting-drywall.html">Painting & Drywall</a>
+<a href="drywall-repair-chicago.html">Drywall Repair</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="flag" aria-hidden="true">
+<div class="flag-stars">★ ★ ★ ★ ★ ★<br> ★ ★ ★ ★ ★<br>★ ★ ★ ★ ★ ★<br> ★ ★ ★ ★ ★<br>★ ★ ★ ★ ★ ★</div>
+</div>
+<div class="hero-content">
+<div class="eyebrow">Chicago Painting & Drywall Specialists</div>
+<h1>QUALITY WORK.<br>LASTING RESULTS.</h1>
+<p>Transforming Chicago homes with detailed painting, dependable drywall installation, and careful wall repairs. Built on craftsmanship, preparation, and pride in every finish.</p>
+<a class="btn" href="painting-drywall-services-chicago.html">Explore Our Services</a>
+<a class="btn btn-outline" href="#about">Discover Our Story</a>
+</div>
+</section>
+
+<main>
+<section class="container split" id="about">
+<div>
+<div class="section-label">Who We Are</div>
+<h2>A Strong Foundation. A Beautiful Finish.</h2>
+<p>Patriot Painting LLC is a fictional, Chicago-inspired painting and drywall company built around one belief: every great finish begins with great preparation.</p>
+<p>Our imagined team brings together residential painting, drywall installation, and wall repair to create inviting, polished spaces. From classic Chicago two-flats to modern condominiums, our approach emphasizes detail, communication, and pride in craftsmanship.</p>
+<p>We believe a newly painted room should feel like more than a cosmetic update. It should make homeowners excited to enjoy their space again.</p>
+</div>
+<div class="feature">
+<h3>Built on Three Principles</h3>
+<p><strong>Preparation:</strong> Addressing surface imperfections before painting begins.</p>
+<p><strong>Craftsmanship:</strong> Giving attention to edges, finishes, joints, and details.</p>
+<p><strong>Respect:</strong> Treating each home and project with care.</p>
+</div>
+</section>
+
+<section class="soft">
+<div class="container">
+<div class="section-label">What We Do</div>
+<h2>Our Painting & Drywall Services</h2>
+<div class="grid">
+<article class="card">
+<h3>Interior & Exterior Painting</h3>
+<p>Refresh walls, ceilings, doors, trim, and suitable exterior surfaces with carefully planned preparation and finish selection.</p>
+<a href="chicago-painting-drywall.html">Explore Painting →</a>
+</article>
+<article class="card">
+<h3>Drywall Installation</h3>
+<p>Create smooth new walls and ceilings for remodels, room updates, and finished interior spaces.</p>
+<a href="painting-drywall-services-chicago.html">Explore Installation →</a>
+</article>
+<article class="card">
+<h3>Drywall Repair</h3>
+<p>Restore damaged surfaces affected by holes, cracks, dents, and other common wall imperfections.</p>
+<a href="drywall-repair-chicago.html">Explore Repairs →</a>
+</article>
+</div>
+</div>
+</section>
+
+<section class="container">
+<div class="section-label">Our Process</div>
+<h2>From First Look to Final Finish</h2>
+<div class="steps">
+<div class="step"><h3>Understand</h3><p>Review the space, identify surface conditions, and establish the goals of the project.</p></div>
+<div class="step"><h3>Prepare</h3><p>Protect the work area, complete necessary repairs, and prepare surfaces for finishing.</p></div>
+<div class="step"><h3>Transform</h3><p>Apply the planned finish, inspect the details, and leave the space ready to enjoy.</p></div>
+</div>
+</section>
+
+<section class="soft">
+<div class="container split">
+<div>
+<div class="section-label">Our Fictional Team</div>
+<h2>People Behind the Paint</h2>
+<p><strong>Michael Bennett — Founder:</strong> An imagined Chicago tradesperson passionate about workmanship and customer relationships.</p>
+<p><strong>Sarah Mitchell — Project Coordinator:</strong> Helps organize schedules, color decisions, and project communication.</p>
+<p><strong>James Walker — Drywall Specialist:</strong> Focuses on wall installation, joint finishing, and surface repairs.</p>
+</div>
+<div class="feature">
+<h3>Inspired by Chicagoland</h3>
+<p>Our fictional service area includes Chicago, Lincoln Park, Lakeview, Logan Square, Wicker Park, and surrounding communities.</p>
+<p>Different buildings have different needs. Our example company focuses on choosing the right approach for each space.</p>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<h2>Ready to Explore Your Next Project?</h2>
+<p>Learn how painting and drywall work together to refresh a home.</p>
+<a class="btn" href="painting-drywall-services-chicago.html">View All Services</a>
+</section>
+</main>
+
+<footer>
+<h3 style="color:white">PATRIOT PAINTING LLC</h3>
+<p>Quality Work. Lasting Results.</p>
+<p>
+<a href="index.html">Home</a>
+<a href="painting-drywall-services-chicago.html">Services</a>
+<a href="chicago-painting-drywall.html">Painting</a>
+<a href="drywall-repair-chicago.html">Drywall Repair</a>
+</p>
+<p>&copy; 2026 Patriot Painting LLC. Fictional educational project.</p>
+<div class="notice">This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.</div>
+</footer>
+</body>
+</html>
